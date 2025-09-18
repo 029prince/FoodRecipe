@@ -1,0 +1,131 @@
+* {
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+  }
+  
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  
+  header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+  
+  }
+  
+  .navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 40px;
+  }
+  
+  button {
+    padding: 10px;
+    border: 2px solid white;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+  
+  }
+  
+  button:nth-child(1) {
+    color: blue;
+    border: 1px solid blue;
+  }
+  
+  button:nth-child(2) {
+    color: peru;
+  border: 1px solid peru;
+  }
+  
+  button:nth-child(3) {
+    color: white;
+    border: 1px solid white;
+  }
+  
+  button:nth-child(4) {
+    color: cadetblue;
+    border: 1px solid cadetblue;
+  }
+  
+  button:nth-child(5) {
+    color: purple;
+    border: 1px solid purple;
+  }
+
+  .text-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-weight: bold;
+  }
+
+  .text-container input{
+    background-color: rgb(245, 233, 220);
+    width: 350px;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    color: black;
+
+  }
+  .food{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    
+  }
+
+  .main {
+    max-width: 280px;
+  }
+  .main h4{
+    padding: 4px;
+    text-align: center;
+    font-size: 18px;
+  }
+  
+  .img-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+    overflow: hidden;
+    width: 300px;
+    height: 350px;
+    transition: 0.7s;
+    padding: 5px;
+  }
+  
+  .img-box img {
+    transition: transform 0.7s ease;
+    transform: translateZ(0);
+  }
+  
+  .img-box img:hover {
+    transform: scale(1.1) translateZ(50px);
+  }
+  .poster {
+    height: 280px;
+    width: 200px;
+    border: 1px solid yellow;
+    border-radius: 10px;
+  
+  }
+
+  
